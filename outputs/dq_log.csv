@@ -1,0 +1,7 @@
+issue,rows_affected,fix,rows_before,rows_after
+"Timestamps in UTC (legacy_pos, '...Z')",102224,Converted to IST (+5:30) before any night/day split,340249,340249
+"City spelled 13 ways (BLR, Bangalore, Bombay, Gurgaon, Hyd, lower case, trailing spaces)",102359,City taken from the store master (store_id -> city),340249,340249
+Duplicate order rows (same order_id exported twice),3702,Kept one row per order_id after fixing time zone and city,340249,336547
+"Test orders (is_test = True, customer C_TEST_QA, GMV 1.00)",900,Removed,336547,335647
+Refunds stored as separate negative rows ('<order_id>-R'),10005,Kept out of order counts; linked to the original order and subtracted from GMV,335647,325642
+Cancelled orders,8661,Excluded (questions use delivered orders only),325642,316981

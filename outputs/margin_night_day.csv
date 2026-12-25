@@ -1,0 +1,3 @@
+period,orders,gmv_per_order,discount_per_order,goods_margin_per_order,delivery_fee_per_order,net_revenue_per_order,rider_cost_per_order,packaging_per_order,store_cost_per_order,contribution_margin_per_order
+Night,29343,475.08,10.84,102.13,11.58,113.71,58.0,7.0,70.23,-21.52
+Day,144383,575.3,11.73,123.99,15.0,138.99,34.81,7.0,0.0,97.17
