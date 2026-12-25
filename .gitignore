@@ -1,0 +1,7 @@
+data/zippto.duckdb
+data/zippto.duckdb.wal
+__pycache__/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
