@@ -1,0 +1,16 @@
+body{font-family:"Helvetica Neue",Arial,sans-serif;font-size:10.5pt;line-height:1.45;color:#1f2933;max-width:900px;margin:auto}
+h1{font-size:15pt;color:#1d3557;border-bottom:2px solid #1d3557;padding-bottom:3px;margin-top:22px}
+h2{font-size:12.5pt;color:#1d3557}
+header h1.title{font-size:20pt;border:none;margin-bottom:0}
+p.subtitle{color:#555;margin-top:2px}
+table{border-collapse:collapse;width:100%;margin:8px 0 12px;font-size:9.5pt}
+th,td{border:1px solid #cbd2d9;padding:4px 6px;vertical-align:top}
+th{background:#eef2f7}
+code{font-size:9pt;background:#f2f4f7;padding:0 3px}
+.pb{page-break-before:always}
+@page{size:A4;margin:16mm 14mm}
+.memo{font-size:9.6pt;line-height:1.32}
+.memo h1{font-size:13.5pt;margin-top:0}
+.memo h2{font-size:11pt;margin:8px 0 3px}
+.memo p,.memo ul{margin:3px 0}
+.memo li{margin:1px 0}
